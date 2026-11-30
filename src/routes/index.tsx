@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useEffect, useRef, useState, type ReactNode } from "react";
-import portrait from "@/assets/ad-mehmood-pracha-cutout.png.asset.json";
+import portrait from "@/assets/ad-mehmood-pracha-cutout-clean.png.asset.json";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -93,12 +93,12 @@ function Index() {
             alt="AD Mehmood Pracha"
             width={896}
             height={1200}
-            className="la-photo pointer-events-none h-[58vh] max-h-[820px] w-auto max-w-full [mask-image:linear-gradient(to_bottom,black_72%,transparent_98%)] sm:h-[70vh] md:h-[62vh]"
+            className="la-photo pointer-events-none h-[56vh] max-h-[820px] w-auto max-w-full [mask-image:linear-gradient(to_bottom,black_72%,transparent_98%)] sm:h-[66vh] md:h-[62vh]"
           />
         </div>
 
         <div
-          className="la-name relative z-10 text-center text-5xl font-bold md:text-7xl"
+          className="la-name relative z-10 mt-8 text-center text-4xl font-bold sm:text-5xl md:text-7xl"
           style={{ fontFamily: "'Great Vibes', cursive" }}
         >
           Adv. Mehmood Pracha
