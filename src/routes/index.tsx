@@ -55,9 +55,12 @@ function Index() {
             className="pointer-events-none absolute left-1/2 top-1/2 h-[190%] w-auto max-w-none -translate-x-1/2 -translate-y-[45%] opacity-60 [mask-image:linear-gradient(to_bottom,black_45%,transparent_95%)]"
           />
         </div>
-        <div className="relative z-10 mx-auto mt-40 flex max-w-6xl items-end justify-between">
+        <div className="relative z-10 mt-32 text-center text-5xl font-bold md:text-7xl" style={{ fontFamily: "'Great Vibes', cursive" }}>
+          Adv. Mehmood Pracha
+        </div>
+        <div className="relative z-10 mx-auto mt-10 flex max-w-6xl items-end justify-between">
           <div className="flex items-center gap-6 text-xs font-medium tracking-wide">
-            <a href="#contact" className="bg-primary px-6 py-3 text-primary-foreground">BOOK NOW</a>
+            <a href="#contact" className="rounded-full bg-primary px-6 py-3 text-primary-foreground">CONSULT NOW</a>
             <a href="#practice" className="border-b border-foreground pb-1">EXPLORE PRACTICE</a>
           </div>
           <div className="hidden text-[11px] leading-6 tracking-[0.3em] sm:block">ADVOCATE<br />SUPREME COURT<br />OF INDIA</div>
