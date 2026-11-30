@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import portrait from "@/assets/ad-mehmood-pracha.png.asset.json";
+import portrait from "@/assets/ad-mehmood-pracha-cutout.png.asset.json";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -44,7 +44,7 @@ function Index() {
           <div className="mt-1 h-px w-10 bg-foreground" />
         </div>
         <div className="relative mx-auto mt-4 flex max-w-6xl items-center justify-center">
-          <h1 className="text-center text-[13vw] font-medium leading-[0.9] tracking-tight md:text-[9rem]">
+          <h1 className="relative z-10 text-center text-[13vw] font-medium leading-[0.9] tracking-tight md:text-[9rem]">
             AD MEHMOOD<br />PRACHA
           </h1>
           <img
@@ -52,10 +52,10 @@ function Index() {
             alt="AD Mehmood Pracha"
             width={896}
             height={1200}
-            className="absolute left-1/2 top-1/2 h-[115%] w-auto -translate-x-1/2 -translate-y-1/2 rounded-3xl object-cover shadow-2xl"
+            className="pointer-events-none absolute left-1/2 top-1/2 h-[190%] w-auto max-w-none -translate-x-1/2 -translate-y-[45%] opacity-60 [mask-image:linear-gradient(to_bottom,black_45%,transparent_95%)]"
           />
         </div>
-        <div className="mx-auto mt-16 flex max-w-6xl items-end justify-between">
+        <div className="relative z-10 mx-auto mt-40 flex max-w-6xl items-end justify-between">
           <div className="flex items-center gap-6 text-xs font-medium tracking-wide">
             <a href="#contact" className="bg-primary px-6 py-3 text-primary-foreground">BOOK NOW</a>
             <a href="#practice" className="border-b border-foreground pb-1">EXPLORE PRACTICE</a>
