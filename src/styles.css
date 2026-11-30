@@ -163,3 +163,116 @@
     color: var(--color-foreground);
   }
 }
+
+/* --- Text / photo entrance animations --- */
+
+@keyframes la-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(22px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes la-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes la-photo-in {
+  from {
+    opacity: 0;
+    transform: scale(0.93);
+  }
+  to {
+    opacity: 0.85;
+    transform: scale(1);
+  }
+}
+
+@keyframes la-name-in {
+  from {
+    opacity: 0;
+    clip-path: inset(0 100% 0 0);
+  }
+  to {
+    opacity: 1;
+    clip-path: inset(0 0 0 0);
+  }
+}
+
+@keyframes la-rule-in {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+.la-anim {
+  animation: la-fade-up 0.9s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.la-photo {
+  animation: la-photo-in 1.6s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.la-name {
+  animation: la-name-in 1.4s cubic-bezier(0.65, 0, 0.35, 1) 0.5s both;
+}
+
+.la-rule {
+  transform-origin: left center;
+  animation: la-rule-in 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.7s both;
+}
+
+.la-reveal {
+  opacity: 0;
+  transform: translateY(26px);
+  transition:
+    opacity 0.9s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.9s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.la-reveal[data-shown="true"] {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.la-d1 {
+  animation-delay: 0.12s;
+}
+.la-d2 {
+  animation-delay: 0.24s;
+}
+.la-d3 {
+  animation-delay: 0.36s;
+}
+.la-d4 {
+  animation-delay: 0.48s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .la-anim,
+  .la-photo,
+  .la-name,
+  .la-rule {
+    animation: none;
+    opacity: 1;
+    transform: none;
+    clip-path: none;
+  }
+  .la-reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
