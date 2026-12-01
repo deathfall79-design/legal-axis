@@ -9,6 +9,8 @@ export const Route = createFileRoute("/")({
       { name: "description", content: "Legal Axis — the legal practice of AD Mehmood Pracha and team." },
       { property: "og:title", content: "Legal Axis — AD Mehmood Pracha" },
       { property: "og:description", content: "Legal Axis — the legal practice of AD Mehmood Pracha and team." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
   component: Index,
@@ -93,12 +95,12 @@ function Index() {
             alt="AD Mehmood Pracha"
             width={896}
             height={1200}
-            className="la-photo pointer-events-none h-[50vh] max-h-[820px] w-auto max-w-full [mask-image:linear-gradient(to_bottom,black_66%,transparent_92%)] sm:h-[62vh] md:h-[56vh]"
+            className="la-photo pointer-events-none h-[38svh] max-h-[820px] w-auto max-w-full [mask-image:linear-gradient(to_bottom,black_66%,transparent_92%)] sm:h-[62vh] md:h-[56vh]"
           />
         </div>
 
         <div
-          className="la-name relative z-10 mt-24 text-center text-4xl font-bold sm:text-5xl md:text-7xl"
+          className="la-name relative z-10 mt-6 py-3 text-center text-4xl font-bold leading-normal sm:mt-12 sm:text-5xl md:text-7xl"
           style={{ fontFamily: "'Great Vibes', cursive" }}
         >
           Adv. Mehmood Pracha
