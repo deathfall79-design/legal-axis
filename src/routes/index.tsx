@@ -93,12 +93,12 @@ function Index() {
             alt="AD Mehmood Pracha"
             width={896}
             height={1200}
-            className="la-photo pointer-events-none h-[56vh] max-h-[820px] w-auto max-w-full [mask-image:linear-gradient(to_bottom,black_72%,transparent_98%)] sm:h-[66vh] md:h-[58vh]"
+            className="la-photo pointer-events-none h-[50vh] max-h-[820px] w-auto max-w-full [mask-image:linear-gradient(to_bottom,black_66%,transparent_92%)] sm:h-[62vh] md:h-[56vh]"
           />
         </div>
 
         <div
-          className="la-name relative z-10 mt-16 text-center text-4xl font-bold sm:text-5xl md:text-7xl"
+          className="la-name relative z-10 mt-24 text-center text-4xl font-bold sm:text-5xl md:text-7xl"
           style={{ fontFamily: "'Great Vibes', cursive" }}
         >
           Adv. Mehmood Pracha
