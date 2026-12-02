@@ -1,14 +1,17 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import portrait from "@/assets/ad-mehmood-pracha-cutout-clean.png.asset.json";
+import { PracticeAreas } from "@/components/practice-areas";
+import { Button } from "@/components/ui/button";
+import { ArrowDown } from "lucide-react";
 
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
       { title: "Legal Axis — AD Mehmood Pracha" },
-      { name: "description", content: "Legal Axis — the legal practice of AD Mehmood Pracha and team." },
+      { name: "description", content: "Explore criminal and civil matters at Legal Axis, the legal practice of Adv. Mehmood Pracha and team." },
       { property: "og:title", content: "Legal Axis — AD Mehmood Pracha" },
-      { property: "og:description", content: "Legal Axis — the legal practice of AD Mehmood Pracha and team." },
+      { property: "og:description", content: "Explore criminal and civil matters at Legal Axis, the legal practice of Adv. Mehmood Pracha and team." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
@@ -110,11 +113,13 @@ function Index() {
         <div className="relative z-10 mx-auto mt-10 flex max-w-6xl items-end justify-between">
           <div className="flex items-center gap-6 text-xs font-medium tracking-wide">
             <a href="#contact" className="la-anim la-d3 rounded-full bg-primary px-6 py-3 text-primary-foreground">CONSULT NOW</a>
-            <a href="#practice" className="la-anim la-d4 border-b border-foreground pb-1">EXPLORE PRACTICE</a>
+            <Button asChild variant="link" className="la-anim la-d4 h-auto rounded-none border-b border-foreground px-0 pb-1 text-xs hover:no-underline"><a href="#practice">EXPLORE NOW <ArrowDown aria-hidden="true" /></a></Button>
           </div>
           <div className="la-anim la-d4 hidden text-[11px] leading-6 tracking-[0.3em] sm:block">ADVOCATE<br />SUPREME COURT<br />OF INDIA</div>
         </div>
       </section>
+
+      <PracticeAreas />
 
       <section id="team" className="bg-primary px-6 py-14 text-primary-foreground">
         <Reveal>

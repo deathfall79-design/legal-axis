@@ -28,3 +28,5 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+- Keep the practice overview in a browser-safe presentation component on the homepage, with `#practice` as its anchor; Explore navigation should scroll to the visible details without a separate page or data service.

@@ -1,0 +1,3 @@
+- [x] Add comprehensive criminal and civil practice details.
+- [x] Connect Explore Now to the practice section with smooth scrolling and reduced-motion support.
+- [x] Verify Explore scrolling and detail visibility on phone and desktop.
