@@ -2,6 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import portrait from "@/assets/ad-mehmood-pracha-cutout-clean.png.asset.json";
 import { PracticeAreas } from "@/components/practice-areas";
+import { SiteFooter } from "@/components/site-footer";
 import { Button } from "@/components/ui/button";
 import { ArrowDown } from "lucide-react";
 
@@ -136,6 +137,8 @@ function Index() {
           ))}
         </div>
       </section>
+
+      <SiteFooter />
     </div>
   );
 }

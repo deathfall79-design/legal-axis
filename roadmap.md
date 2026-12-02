@@ -1,3 +1,6 @@
 - [x] Add comprehensive criminal and civil practice details.
 - [x] Connect Explore Now to the practice section with smooth scrolling and reduced-motion support.
 - [x] Verify Explore scrolling and detail visibility on phone and desktop.
+- [ ] Add bottom Terms & Services and Privacy Policy links.
+- [ ] Create separate legal pages with the supplied text and accurate service disclosures.
+- [ ] Verify both footer links and their page content.

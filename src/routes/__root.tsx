@@ -82,13 +82,12 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: "Legal Axis" },
-      { name: "description", content: "Lovable Generated Project" },
-      { name: "author", content: "Lovable" },
+      { name: "description", content: "Legal Axis provides general information about criminal and civil legal matters and the practice of Adv. Mehmood Pracha." },
+      { name: "author", content: "Legal Axis" },
       { property: "og:title", content: "Legal Axis" },
-      { property: "og:description", content: "Lovable Generated Project" },
+      { property: "og:description", content: "Legal Axis provides general information about criminal and civil legal matters and the practice of Adv. Mehmood Pracha." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:site", content: "@Lovable" },
     ],
     links: [
       {
