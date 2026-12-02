@@ -32,44 +32,44 @@ const civilMatters = [
 
 export function PracticeAreas() {
   return (
-    <section id="practice" aria-labelledby="practice-heading" className="scroll-mt-6 px-6 py-14 md:py-20">
+    <section id="practice" aria-labelledby="practice-heading" className="scroll-mt-6 bg-primary px-6 py-14 text-primary-foreground md:py-20">
       <div className="mx-auto max-w-6xl">
-        <div className="border-t border-foreground/20 pt-8">
+        <div className="border-t border-primary-foreground/15 pt-8">
           <p className="text-xs font-semibold">LEGAL AXIS / PRACTICE AREAS</p>
           <h2 id="practice-heading" className="mt-4 text-4xl font-extrabold leading-tight md:text-6xl">CRIMINAL &amp; CIVIL<br />MATTERS</h2>
-          <p className="mt-5 max-w-2xl text-sm leading-7 text-foreground/75">Legal advice and representation across criminal proceedings, civil disputes and related court remedies, from initial advice and drafting to trial, appeal and enforcement.</p>
+          <p className="mt-5 max-w-2xl text-sm leading-7 text-primary-foreground/65">Legal advice and representation across criminal proceedings, civil disputes and related court remedies, from initial advice and drafting to trial, appeal and enforcement.</p>
         </div>
         <div className="mt-12 grid gap-12 md:grid-cols-2 md:gap-10">
           <article aria-labelledby="criminal-heading" className="min-w-0">
-            <div className="flex items-center gap-4 border-b-2 border-foreground pb-5">
+            <div className="flex items-center gap-4 pb-6">
               <span className="flex size-12 shrink-0 items-center justify-center rounded-lg bg-tile-2 text-primary"><Gavel aria-hidden="true" className="size-6" /></span>
               <h3 id="criminal-heading" className="text-2xl font-bold">Criminal matters</h3>
             </div>
-            <dl className="divide-y divide-foreground/15">
+            <dl className="grid gap-6">
               {criminalMatters.map((matter) => (
-                <div key={matter.title} className="py-5">
-                  <dt className="text-base font-bold leading-6">{matter.title}</dt>
-                  <dd className="mt-2 text-sm leading-6 text-foreground/75">{matter.detail}</dd>
+                <div key={matter.title} className="rounded-2xl border border-primary-foreground/15 p-6 sm:p-8">
+                  <dt className="text-lg font-bold uppercase leading-7 sm:text-xl">{matter.title}</dt>
+                  <dd className="mt-4 text-base leading-7 text-primary-foreground/65">{matter.detail}</dd>
                 </div>
               ))}
             </dl>
           </article>
           <article aria-labelledby="civil-heading" className="min-w-0">
-            <div className="flex items-center gap-4 border-b-2 border-foreground pb-5">
+            <div className="flex items-center gap-4 pb-6">
               <span className="flex size-12 shrink-0 items-center justify-center rounded-lg bg-tile-3 text-primary"><Scale aria-hidden="true" className="size-6" /></span>
               <h3 id="civil-heading" className="text-2xl font-bold">Civil matters</h3>
             </div>
-            <dl className="divide-y divide-foreground/15">
+            <dl className="grid gap-6">
               {civilMatters.map((matter) => (
-                <div key={matter.title} className="py-5">
-                  <dt className="text-base font-bold leading-6">{matter.title}</dt>
-                  <dd className="mt-2 text-sm leading-6 text-foreground/75">{matter.detail}</dd>
+                <div key={matter.title} className="rounded-2xl border border-primary-foreground/15 p-6 sm:p-8">
+                  <dt className="text-lg font-bold uppercase leading-7 sm:text-xl">{matter.title}</dt>
+                  <dd className="mt-4 text-base leading-7 text-primary-foreground/65">{matter.detail}</dd>
                 </div>
               ))}
             </dl>
           </article>
         </div>
-        <p className="mt-8 border-t border-foreground/20 pt-6 text-xs leading-6 text-foreground/65">This is a general overview, not legal advice or a guarantee of outcome. The appropriate remedy, forum, limitation period and applicable law depend on the facts of each matter. Representation is subject to case review and acceptance.</p>
+        <p className="mt-8 border-t border-primary-foreground/15 pt-6 text-xs leading-6 text-primary-foreground/65">This is a general overview, not legal advice or a guarantee of outcome. The appropriate remedy, forum, limitation period and applicable law depend on the facts of each matter. Representation is subject to case review and acceptance.</p>
       </div>
     </section>
   );
