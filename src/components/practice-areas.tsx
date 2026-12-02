@@ -1,5 +1,3 @@
-import { Gavel, Scale } from "lucide-react";
-
 const criminalMatters = [
   { title: "Bail & anticipatory bail", detail: "Regular, interim and anticipatory bail applications; bail cancellation and challenges to bail orders." },
   { title: "FIRs & criminal complaints", detail: "Advice on police complaints, FIR registration, private complaints and remedies when a complaint is not acted upon." },
@@ -41,8 +39,7 @@ export function PracticeAreas() {
         </div>
         <div className="mt-12 grid gap-12 md:grid-cols-2 md:gap-10">
           <article aria-labelledby="criminal-heading" className="min-w-0">
-            <div className="flex items-center gap-4 pb-6">
-              <span className="flex size-12 shrink-0 items-center justify-center rounded-lg bg-tile-2 text-primary"><Gavel aria-hidden="true" className="size-6" /></span>
+            <div className="pb-6">
               <h3 id="criminal-heading" className="text-2xl font-bold">Criminal matters</h3>
             </div>
             <dl className="grid gap-6">
@@ -55,8 +52,7 @@ export function PracticeAreas() {
             </dl>
           </article>
           <article aria-labelledby="civil-heading" className="min-w-0">
-            <div className="flex items-center gap-4 pb-6">
-              <span className="flex size-12 shrink-0 items-center justify-center rounded-lg bg-tile-3 text-primary"><Scale aria-hidden="true" className="size-6" /></span>
+            <div className="pb-6">
               <h3 id="civil-heading" className="text-2xl font-bold">Civil matters</h3>
             </div>
             <dl className="grid gap-6">
