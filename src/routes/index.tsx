@@ -17,10 +17,12 @@ export const Route = createFileRoute("/")({
 });
 
 const team = [
-  { name: "Ayesha Khan", role: "Senior Associate", tone: "bg-tile-1" },
-  { name: "Rahul Verma", role: "Associate", tone: "bg-tile-2" },
-  { name: "Sana Qureshi", role: "Legal Counsel", tone: "bg-tile-3" },
-  { name: "Imran Siddiqui", role: "Junior Associate", tone: "bg-tile-4" },
+  { name: "Adv. Mehmood Pracha", role: "Associate", tone: "bg-tile-1" },
+  { name: "Adv. Nikhil", role: "Associate", tone: "bg-tile-2" },
+  { name: "Adv. Sanawar", role: "Associate", tone: "bg-tile-3" },
+  { name: "Adv. Nujhat Naseem", role: "Associate", tone: "bg-tile-4" },
+  { name: "Adv. Syed Adeel Hasan", role: "Associate", tone: "bg-tile-5" },
+  { name: "Adv. Kumail Abbas", role: "Associate", tone: "bg-tile-6" },
 ];
 
 function Reveal({
@@ -119,11 +121,11 @@ function Index() {
         <Reveal>
           <h2 className="mx-auto max-w-6xl text-5xl font-extrabold tracking-tight md:text-7xl">OUR TEAM</h2>
         </Reveal>
-        <div className="mx-auto mt-10 grid max-w-6xl gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mx-auto mt-10 grid max-w-6xl gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {team.map((m, i) => (
-            <Reveal key={m.name} delay={i * 120}>
+            <Reveal key={m.name} delay={i * 90}>
               <div className={`${m.tone} flex h-48 flex-col justify-end rounded-3xl p-6 text-primary`}>
-                <div className="text-xl font-bold">{m.name}</div>
+                <div className="text-lg font-bold leading-snug sm:text-xl">{m.name}</div>
                 <div className="text-sm opacity-80">{m.role}</div>
               </div>
             </Reveal>

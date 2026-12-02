@@ -67,6 +67,8 @@
   --color-tile-2: var(--tile-2);
   --color-tile-3: var(--tile-3);
   --color-tile-4: var(--tile-4);
+  --color-tile-5: var(--tile-5);
+  --color-tile-6: var(--tile-6);
   --color-sidebar: var(--sidebar);
   --color-sidebar-foreground: var(--sidebar-foreground);
   --color-sidebar-primary: var(--sidebar-primary);
@@ -84,6 +86,8 @@
   --tile-2: oklch(0.78 0.11 30);
   --tile-3: oklch(0.8 0.09 200);
   --tile-4: oklch(0.82 0.1 145);
+  --tile-5: oklch(0.84 0.09 60);
+  --tile-6: oklch(0.79 0.12 260);
   --foreground: oklch(0.129 0.042 264.695);
   --card: oklch(1 0 0);
   --card-foreground: oklch(0.129 0.042 264.695);
