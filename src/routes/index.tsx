@@ -17,12 +17,11 @@ export const Route = createFileRoute("/")({
 });
 
 const team = [
-  { name: "Adv. Mehmood Pracha", role: "Associate", tone: "bg-tile-1" },
-  { name: "Adv. Nikhil", role: "Associate", tone: "bg-tile-2" },
-  { name: "Adv. Sanawar", role: "Associate", tone: "bg-tile-3" },
-  { name: "Adv. Nujhat Naseem", role: "Associate", tone: "bg-tile-4" },
-  { name: "Adv. Syed Adeel Hasan", role: "Associate", tone: "bg-tile-5" },
-  { name: "Adv. Kumail Abbas", role: "Associate", tone: "bg-tile-6" },
+  { name: "Adv. Nikhil", role: "Associate", tone: "bg-tile-1" },
+  { name: "Adv. Sanawar", role: "Associate", tone: "bg-tile-2" },
+  { name: "Adv. Nujhat Naseem", role: "Associate", tone: "bg-tile-3" },
+  { name: "Adv. Syed Adeel Hasan", role: "Associate", tone: "bg-tile-4" },
+  { name: "Adv. Kumail Abbas", role: "Associate", tone: "bg-tile-5" },
 ];
 
 function Reveal({
