@@ -1,37 +1,9 @@
-import {
-  Outlet,
-  createMemoryHistory,
-  createRootRoute,
-  createRoute,
-  createRouter,
-  RouterProvider,
-} from "@tanstack/react-router";
-import { render, screen, waitFor, within } from "@testing-library/react";
+import { render, screen } from "@testing-library/react";
 import { describe, expect, it } from "vitest";
 
 import { ContactSection } from "@/components/contact-section";
-import { SiteFooter } from "@/components/site-footer";
 
 const ADDRESS = "C66, 2nd Floor, East Nizamuddin, New Delhi – 110013";
-
-// The footer renders a router <Link>, so it needs a router around it.
-function renderFooter() {
-  const rootRoute = createRootRoute({
-    component: () => (
-      <>
-        <SiteFooter />
-        <Outlet />
-      </>
-    ),
-  });
-  const indexRoute = createRoute({ getParentRoute: () => rootRoute, path: "/" });
-  const router = createRouter({
-    routeTree: rootRoute.addChildren([indexRoute]),
-    history: createMemoryHistory({ initialEntries: ["/"] }),
-  });
-
-  return render(<RouterProvider router={router} />);
-}
 
 describe("Contact details", () => {
   it("links the office phone, WhatsApp, Instagram and email", () => {
@@ -65,10 +37,4 @@ describe("Contact details", () => {
     );
   });
 
-  it("repeats the office address at the very bottom of the page", async () => {
-    renderFooter();
-
-    const footer = await waitFor(() => screen.getByRole("contentinfo"));
-    expect(within(footer).getByText(ADDRESS)).toBeInTheDocument();
-  });
 });

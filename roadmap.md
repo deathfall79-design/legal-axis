@@ -6,4 +6,4 @@
 - [x] Verify both footer links and their page content.
 - [x] Keep only the first line of the Cookies and Analytics section in the Privacy Policy.
 - [x] Add a contact section: call button, WhatsApp/Instagram/email links, office address and map.
-- [x] Show the office address at the very bottom of the page.
+- [x] Replace the bottom office address with a Legal Axis copyright line.
