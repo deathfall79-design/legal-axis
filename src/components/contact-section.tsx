@@ -1,4 +1,4 @@
-import { MapPin, Phone } from "lucide-react";
+import { ArrowUpRight, MapPin, Phone } from "lucide-react";
 
 import { EmailIcon, InstagramIcon, WhatsAppIcon } from "@/components/social-icons";
 import {
@@ -71,7 +71,7 @@ export function ContactSection() {
                   <a
                     href={href}
                     {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
-                    className="flex items-center gap-4 rounded-2xl border border-foreground/15 px-5 py-4 text-xs font-bold tracking-[0.15em] transition-colors hover:border-foreground/40"
+                    className="group flex items-center gap-4 rounded-2xl border border-foreground/15 px-5 py-4 text-xs font-bold tracking-[0.15em] transition-colors hover:border-foreground/40"
                   >
                     <Icon className="h-4 w-4 shrink-0" />
                     <span className="min-w-0">
@@ -80,6 +80,10 @@ export function ContactSection() {
                         {note}
                       </span>
                     </span>
+                    <ArrowUpRight
+                      aria-hidden="true"
+                      className="ml-auto h-4 w-4 shrink-0 text-muted-foreground transition-transform group-hover:translate-x-0.5 group-hover:translate-y-[-2px] group-hover:text-foreground"
+                    />
                   </a>
                 </li>
               ))}
