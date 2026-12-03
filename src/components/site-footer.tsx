@@ -1,4 +1,13 @@
 import { Link } from "@tanstack/react-router";
+import { MapPin } from "lucide-react";
+
+import {
+  EMAIL_ADDRESS,
+  EMAIL_HREF,
+  OFFICE_ADDRESS,
+  PHONE_DISPLAY,
+  PHONE_TEL_HREF,
+} from "@/lib/contact";
 
 export function SiteFooter() {
   return (
@@ -16,6 +25,22 @@ export function SiteFooter() {
             PRIVACY POLICY
           </Link>
         </nav>
+      </div>
+
+      <div className="mx-auto mt-6 max-w-6xl border-t border-primary-foreground/15 pt-5 text-center text-xs leading-6 text-primary-foreground/70 sm:text-left">
+        <p className="flex flex-wrap items-center justify-center gap-x-2 sm:justify-start">
+          <MapPin aria-hidden="true" className="h-3.5 w-3.5 shrink-0" />
+          <span className="font-semibold text-primary-foreground">{OFFICE_ADDRESS}</span>
+        </p>
+        <p className="mt-1 flex flex-wrap items-center justify-center gap-x-3 sm:justify-start">
+          <a href={PHONE_TEL_HREF} className="underline-offset-4 transition-opacity hover:underline hover:opacity-80">
+            Call {PHONE_DISPLAY}
+          </a>
+          <span aria-hidden="true">·</span>
+          <a href={EMAIL_HREF} className="underline-offset-4 transition-opacity hover:underline hover:opacity-80">
+            {EMAIL_ADDRESS}
+          </a>
+        </p>
       </div>
     </footer>
   );
