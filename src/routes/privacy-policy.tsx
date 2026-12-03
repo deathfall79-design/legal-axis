@@ -32,15 +32,6 @@ function PrivacyPolicyPage() {
 
       <LegalSection title="3. Cookies and Analytics">
         <p>This website does not use cookies for tracking or advertising purposes.</p>
-        <p>
-          Lovable&apos;s analytics uses no cookies, stores nothing on your device, does not keep IP addresses and does not identify you. Lovable collects this data for us.{" "}
-          <a href="https://lovable.dev/privacy" target="_blank" rel="noreferrer" className="font-medium text-foreground underline underline-offset-4">Lovable&apos;s privacy policy</a>{" "}
-          explains how it handles it.
-        </p>
-        <p>On this site, it records the pages visited, where visitors came from, their country, browser, operating system and device type, how long they stay, how fast pages load, errors, and which buttons and links they click. Detailed data is kept for 90 days and daily summaries for a year.</p>
-        <p>We record clicks and other actions for every visitor, unless your browser sends a Global Privacy Control signal.</p>
-        <p>We count basic visit statistics for every visitor: pages visited, time on page, page speed and errors. This uses no cookies and doesn&apos;t identify you.</p>
-        <p>Our hosting provider sets one strictly necessary cookie. It makes sure every page you load comes from the same version of the site. It holds no information about you and expires within 7 days.</p>
       </LegalSection>
 
       <LegalSection title="4. Data Security">
