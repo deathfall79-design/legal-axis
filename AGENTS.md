@@ -30,3 +30,4 @@ use the editor.
 <!-- LOVABLE:END -->
 
 - Keep the practice overview in a browser-safe presentation component on the homepage, with `#practice` as its anchor; Explore navigation should scroll to the visible details without a separate page or data service.
+- Mount the disclaimer in the shared root as a hydration-safe controlled alert dialog; this covers direct page visits and keeps acknowledgement across in-app navigation without storing visitor data.

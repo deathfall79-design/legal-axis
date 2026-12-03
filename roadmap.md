@@ -7,3 +7,4 @@
 - [x] Keep only the first line of the Cookies and Analytics section in the Privacy Policy.
 - [x] Add a contact section: call button, WhatsApp/Instagram/email links, office address and map.
 - [x] Replace the bottom office address with a Legal Axis copyright line.
+- [ ] Add and verify the rounded disclaimer popup with acknowledgement and fade animations.
