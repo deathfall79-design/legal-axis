@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import portrait from "@/assets/ad-mehmood-pracha-cutout-clean.png.asset.json";
+import monogram from "@/assets/legal-axis-monogram.png.asset.json";
 import { ContactSection } from "@/components/contact-section";
 import { PracticeAreas } from "@/components/practice-areas";
 import { SiteFooter } from "@/components/site-footer";
@@ -70,18 +71,20 @@ function Reveal({
 function Index() {
   return (
     <div className="min-h-screen bg-background font-sans text-foreground">
-      <div className="la-anim flex justify-between bg-primary px-6 py-2 text-[11px] font-medium tracking-wide text-primary-foreground">
-        <span>FREE CONSULTATION ON FIRST VISIT</span>
-        <span className="hidden gap-3 sm:flex">
-          <span>BOOK APPOINTMENT</span><span>|</span><span>HELP</span>
-        </span>
-      </div>
-
       <header className="la-anim la-d1 grid grid-cols-3 items-center px-6 py-6 text-xs tracking-wide">
         <nav className="hidden gap-8 md:flex">
           <a href="#practice">PRACTICE</a><a href="#about">ABOUT</a><a href="#team">TEAM</a>
         </nav>
-        <div className="col-span-3 text-center text-3xl font-medium tracking-[0.15em] md:col-span-1">LEGAL AXIS</div>
+        <div className="col-span-3 flex flex-col items-center gap-2 md:col-span-1">
+          <img
+            src={monogram.url}
+            alt="Legal Axis monogram"
+            width={867}
+            height={678}
+            className="h-10 w-auto sm:h-12"
+          />
+          <span className="text-2xl font-medium tracking-[0.15em] sm:text-3xl">LEGAL AXIS</span>
+        </div>
         <div className="hidden justify-end gap-6 md:flex"><a href="#contact">CONTACT</a></div>
       </header>
 

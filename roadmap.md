@@ -11,3 +11,5 @@
 - [x] Remove CASE STATUS and start website animations after I AGREE.
 - [x] Add Sohail Rana as Legal clerk.
 - [x] Add thin black map sides/bottom and a broad address header; verify phone and desktop.
+- [x] Place the chosen "La." monogram centered at the top of the header and set it as the favicon.
+- [x] Remove the FREE CONSULTATION ON FIRST VISIT top bar.
