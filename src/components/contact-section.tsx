@@ -90,12 +90,12 @@ export function ContactSection() {
             </ul>
           </div>
 
-          <div className="min-w-0">
-            <div className="flex items-start gap-3">
+          <div className="min-w-0 overflow-hidden rounded-lg border-x-2 border-b-2 border-primary bg-primary">
+            <div className="flex items-start gap-3 bg-primary px-5 py-5 text-primary-foreground">
               <MapPin aria-hidden="true" className="mt-1 h-4 w-4 shrink-0" />
               <address className="text-sm font-semibold not-italic leading-6">
                 Office address
-                <span className="mt-1 block font-medium text-muted-foreground">
+                  <span className="mt-1 block font-medium text-primary-foreground/80">
                   {OFFICE_ADDRESS}
                 </span>
               </address>
@@ -106,7 +106,7 @@ export function ContactSection() {
               src={MAP_EMBED_SRC}
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
-              className="mt-5 h-72 w-full rounded-2xl border border-foreground/15 md:h-80"
+               className="block h-72 w-full border-0 md:h-80"
             />
           </div>
         </div>

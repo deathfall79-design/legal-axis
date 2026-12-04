@@ -7,4 +7,7 @@
 - [x] Keep only the first line of the Cookies and Analytics section in the Privacy Policy.
 - [x] Add a contact section: call button, WhatsApp/Instagram/email links, office address and map.
 - [x] Replace the bottom office address with a Legal Axis copyright line.
-- [ ] Add and verify the rounded disclaimer popup with acknowledgement and fade animations.
+- [x] Add and verify the rounded disclaimer popup with acknowledgement and fade animations.
+- [x] Remove CASE STATUS and start website animations after I AGREE.
+- [x] Add Sohail Rana as Legal clerk.
+- [x] Add thin black map sides/bottom and a broad address header; verify phone and desktop.

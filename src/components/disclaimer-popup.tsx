@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { useDisclaimer } from "@/components/disclaimer-context";
 
 import {
   AlertDialog,
@@ -11,6 +12,7 @@ import {
 } from "@/components/ui/alert-dialog";
 
 export function DisclaimerPopup() {
+  const { acknowledge } = useDisclaimer();
   const [open, setOpen] = useState(false);
 
   useEffect(() => {
@@ -30,7 +32,7 @@ export function DisclaimerPopup() {
           </AlertDialogDescription>
         </AlertDialogHeader>
         <AlertDialogFooter>
-          <AlertDialogAction className="h-12 w-full rounded-lg font-bold sm:w-auto sm:px-9">I AGREE</AlertDialogAction>
+          <AlertDialogAction onClick={acknowledge} className="h-12 w-full rounded-lg font-bold sm:w-auto sm:px-9">I AGREE</AlertDialogAction>
         </AlertDialogFooter>
       </AlertDialogContent>
     </AlertDialog>

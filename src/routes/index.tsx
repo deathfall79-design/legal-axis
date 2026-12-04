@@ -6,6 +6,8 @@ import { PracticeAreas } from "@/components/practice-areas";
 import { SiteFooter } from "@/components/site-footer";
 import { Button } from "@/components/ui/button";
 import { ArrowDown } from "lucide-react";
+import { useDisclaimer } from "@/components/disclaimer-context";
+import { team } from "@/lib/team";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -21,14 +23,6 @@ export const Route = createFileRoute("/")({
   component: Index,
 });
 
-const team = [
-  { name: "Adv. Nikhil", role: "Associate", tone: "bg-tile-1" },
-  { name: "Adv. Sanawar", role: "Associate", tone: "bg-tile-2" },
-  { name: "Adv. Nujhat Naseem", role: "Associate", tone: "bg-tile-3" },
-  { name: "Adv. Syed Adeel Hasan", role: "Associate", tone: "bg-tile-4" },
-  { name: "Adv. Kumail Abbas", role: "Associate", tone: "bg-tile-5" },
-];
-
 function Reveal({
   children,
   className = "",
@@ -39,9 +33,11 @@ function Reveal({
   delay?: number;
 }) {
   const ref = useRef<HTMLDivElement>(null);
+  const { acknowledged } = useDisclaimer();
   const [shown, setShown] = useState(false);
 
   useEffect(() => {
+    if (!acknowledged) return;
     const el = ref.current;
     if (!el) return;
     const io = new IntersectionObserver(
@@ -57,7 +53,7 @@ function Reveal({
     );
     io.observe(el);
     return () => io.disconnect();
-  }, []);
+  }, [acknowledged]);
 
   return (
     <div
@@ -77,7 +73,7 @@ function Index() {
       <div className="la-anim flex justify-between bg-primary px-6 py-2 text-[11px] font-medium tracking-wide text-primary-foreground">
         <span>FREE CONSULTATION ON FIRST VISIT</span>
         <span className="hidden gap-3 sm:flex">
-          <span>BOOK APPOINTMENT</span><span>|</span><span>CASE STATUS</span><span>|</span><span>HELP</span>
+          <span>BOOK APPOINTMENT</span><span>|</span><span>HELP</span>
         </span>
       </div>
 

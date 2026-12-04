@@ -10,6 +10,7 @@ import {
 } from "@tanstack/react-router";
 import { useEffect, type ReactNode } from "react";
 import { DisclaimerPopup } from "@/components/disclaimer-popup";
+import { DisclaimerProvider } from "@/components/disclaimer-context";
 
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
@@ -125,8 +126,10 @@ function RootComponent() {
   return (
     <QueryClientProvider client={queryClient}>
       {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
-      <Outlet />
-      <DisclaimerPopup />
+      <DisclaimerProvider>
+        <Outlet />
+        <DisclaimerPopup />
+      </DisclaimerProvider>
     </QueryClientProvider>
   );
 }
