@@ -1,4 +1,5 @@
 import { Link } from "@tanstack/react-router";
+import { Reveal } from "@/components/reveal";
 
 import {
   EMAIL_ADDRESS,
@@ -10,7 +11,7 @@ import {
 export function SiteFooter() {
   return (
     <footer className="border-t border-primary-foreground/15 bg-primary px-6 py-8 text-primary-foreground">
-      <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-5 text-center sm:flex-row sm:text-left">
+      <Reveal className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-5 text-center sm:flex-row sm:text-left">
         <Link to="/" className="text-sm font-bold tracking-[0.15em]">
           LEGAL AXIS
         </Link>
@@ -23,9 +24,9 @@ export function SiteFooter() {
             PRIVACY POLICY
           </Link>
         </nav>
-      </div>
+      </Reveal>
 
-      <div className="mx-auto mt-6 max-w-6xl border-t border-primary-foreground/15 pt-5 text-center text-xs leading-6 text-primary-foreground/70 sm:text-left">
+      <Reveal className="mx-auto mt-6 max-w-6xl border-t border-primary-foreground/15 pt-5 text-center text-xs leading-6 text-primary-foreground/70 sm:text-left">
         <p>Copyright © 2026 Legal Axis. All rights reserved.</p>
         <p className="mt-1 flex flex-wrap items-center justify-center gap-x-3 sm:justify-start">
           <a href={PHONE_TEL_HREF} className="underline-offset-4 transition-opacity hover:underline hover:opacity-80">
@@ -36,7 +37,7 @@ export function SiteFooter() {
             {EMAIL_ADDRESS}
           </a>
         </p>
-      </div>
+      </Reveal>
     </footer>
   );
 }

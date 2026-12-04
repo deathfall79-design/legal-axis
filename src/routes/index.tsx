@@ -1,5 +1,4 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { useEffect, useRef, useState, type ReactNode } from "react";
 import portrait from "@/assets/ad-mehmood-pracha-cutout-clean.png.asset.json";
 import monogram from "@/assets/legal-axis-monogram.png.asset.json";
 import { ContactSection } from "@/components/contact-section";
@@ -7,7 +6,7 @@ import { PracticeAreas } from "@/components/practice-areas";
 import { SiteFooter } from "@/components/site-footer";
 import { Button } from "@/components/ui/button";
 import { ArrowDown } from "lucide-react";
-import { useDisclaimer } from "@/components/disclaimer-context";
+import { Reveal } from "@/components/reveal";
 import { team } from "@/lib/team";
 
 export const Route = createFileRoute("/")({
@@ -24,50 +23,6 @@ export const Route = createFileRoute("/")({
   component: Index,
 });
 
-function Reveal({
-  children,
-  className = "",
-  delay = 0,
-}: {
-  children: ReactNode;
-  className?: string;
-  delay?: number;
-}) {
-  const ref = useRef<HTMLDivElement>(null);
-  const { acknowledged } = useDisclaimer();
-  const [shown, setShown] = useState(false);
-
-  useEffect(() => {
-    if (!acknowledged) return;
-    const el = ref.current;
-    if (!el) return;
-    const io = new IntersectionObserver(
-      (entries) => {
-        const entry = entries[0];
-        if (!entry) return;
-        if (entry.isIntersecting || entry.boundingClientRect.top < 0) {
-          setShown(true);
-          io.disconnect();
-        }
-      },
-      { threshold: 0.01, rootMargin: "0px 0px -8% 0px" },
-    );
-    io.observe(el);
-    return () => io.disconnect();
-  }, [acknowledged]);
-
-  return (
-    <div
-      ref={ref}
-      data-shown={shown}
-      className={`la-reveal ${className}`}
-      style={delay ? { transitionDelay: `${delay}ms` } : undefined}
-    >
-      {children}
-    </div>
-  );
-}
-
 function Index() {
   return (
     <div className="min-h-screen bg-background font-sans text-foreground">
@@ -83,7 +38,7 @@ function Index() {
             height={678}
             className="h-10 w-auto sm:h-12"
           />
-          <span className="text-2xl font-medium tracking-[0.15em] sm:text-3xl">LEGAL AXIS</span>
+          <span className="text-sm font-medium tracking-[0.15em] sm:text-base">LEGAL AXIS</span>
         </div>
         <div className="hidden justify-end gap-6 md:flex"><a href="#contact">CONTACT</a></div>
       </header>

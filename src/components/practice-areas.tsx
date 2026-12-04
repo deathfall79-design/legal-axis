@@ -1,3 +1,5 @@
+import { Reveal } from "@/components/reveal";
+
 const criminalMatters = [
   { title: "Bail & anticipatory bail", detail: "Regular, interim and anticipatory bail applications; bail cancellation and challenges to bail orders." },
   { title: "FIRs & criminal complaints", detail: "Advice on police complaints, FIR registration, private complaints and remedies when a complaint is not acted upon." },
@@ -32,40 +34,40 @@ export function PracticeAreas() {
   return (
     <section id="practice" aria-labelledby="practice-heading" className="scroll-mt-6 bg-primary px-6 py-14 text-primary-foreground md:py-20">
       <div className="mx-auto max-w-6xl">
-        <div className="border-t border-primary-foreground/15 pt-8">
+        <Reveal className="border-t border-primary-foreground/15 pt-8">
           <p className="text-xs font-semibold">LEGAL AXIS / PRACTICE AREAS</p>
           <h2 id="practice-heading" className="mt-4 text-4xl font-extrabold leading-tight md:text-6xl">CRIMINAL &amp; CIVIL<br />MATTERS</h2>
           <p className="mt-5 max-w-2xl text-sm leading-7 text-primary-foreground/65">Legal advice and representation across criminal proceedings, civil disputes and related court remedies, from initial advice and drafting to trial, appeal and enforcement.</p>
-        </div>
+        </Reveal>
         <div className="mt-12 grid gap-12 md:grid-cols-2 md:gap-10">
           <article aria-labelledby="criminal-heading" className="min-w-0">
-            <div className="pb-6">
+            <Reveal className="pb-6">
               <h3 id="criminal-heading" className="text-2xl font-bold">Criminal matters</h3>
-            </div>
+            </Reveal>
             <dl className="grid gap-6">
               {criminalMatters.map((matter) => (
-                <div key={matter.title} className="rounded-2xl border border-primary-foreground/15 p-6 sm:p-8">
+                <Reveal key={matter.title} className="rounded-2xl border border-primary-foreground/15 p-6 sm:p-8">
                   <dt className="text-lg font-bold uppercase leading-7 sm:text-xl">{matter.title}</dt>
                   <dd className="mt-4 text-base leading-7 text-primary-foreground/65">{matter.detail}</dd>
-                </div>
+                </Reveal>
               ))}
             </dl>
           </article>
           <article aria-labelledby="civil-heading" className="min-w-0">
-            <div className="pb-6">
+            <Reveal className="pb-6">
               <h3 id="civil-heading" className="text-2xl font-bold">Civil matters</h3>
-            </div>
+            </Reveal>
             <dl className="grid gap-6">
               {civilMatters.map((matter) => (
-                <div key={matter.title} className="rounded-2xl border border-primary-foreground/15 p-6 sm:p-8">
+                <Reveal key={matter.title} className="rounded-2xl border border-primary-foreground/15 p-6 sm:p-8">
                   <dt className="text-lg font-bold uppercase leading-7 sm:text-xl">{matter.title}</dt>
                   <dd className="mt-4 text-base leading-7 text-primary-foreground/65">{matter.detail}</dd>
-                </div>
+                </Reveal>
               ))}
             </dl>
           </article>
         </div>
-        <p className="mt-8 border-t border-primary-foreground/15 pt-6 text-xs leading-6 text-primary-foreground/65">This is a general overview, not legal advice or a guarantee of outcome. The appropriate remedy, forum, limitation period and applicable law depend on the facts of each matter. Representation is subject to case review and acceptance.</p>
+        <Reveal className="mt-8 border-t border-primary-foreground/15 pt-6 text-xs leading-6 text-primary-foreground/65"><p>This is a general overview, not legal advice or a guarantee of outcome. The appropriate remedy, forum, limitation period and applicable law depend on the facts of each matter. Representation is subject to case review and acceptance.</p></Reveal>
       </div>
     </section>
   );

@@ -1,4 +1,5 @@
 import { ArrowUpRight, MapPin, Phone } from "lucide-react";
+import { Reveal } from "@/components/reveal";
 
 import { EmailIcon, InstagramIcon, WhatsAppIcon } from "@/components/social-icons";
 import {
@@ -44,7 +45,7 @@ export function ContactSection() {
       className="scroll-mt-6 bg-background px-6 py-14 md:py-20"
     >
       <div className="mx-auto max-w-6xl">
-        <div className="border-t border-foreground/15 pt-8">
+        <Reveal className="border-t border-foreground/15 pt-8">
           <p className="text-xs font-semibold tracking-[0.2em]">LEGAL AXIS / CONTACT</p>
           <h2 id="contact-heading" className="mt-4 text-4xl font-extrabold leading-tight md:text-6xl">
             CONTACT US
@@ -53,10 +54,10 @@ export function ContactSection() {
             Call the office, message on WhatsApp, or write by email. The map shows where to find
             us.
           </p>
-        </div>
+        </Reveal>
 
         <div className="mt-10 grid gap-10 md:grid-cols-2 md:gap-12">
-          <div className="min-w-0">
+          <Reveal className="min-w-0">
             <a
               href={PHONE_TEL_HREF}
               className="inline-flex items-center gap-3 rounded-full bg-primary px-8 py-4 text-sm font-bold tracking-[0.15em] text-primary-foreground transition-opacity hover:opacity-90"
@@ -88,9 +89,9 @@ export function ContactSection() {
                 </li>
               ))}
             </ul>
-          </div>
+          </Reveal>
 
-          <div className="min-w-0 overflow-hidden rounded-lg border-x-2 border-b-2 border-primary bg-primary">
+          <Reveal delay={120} className="min-w-0 overflow-hidden rounded-lg border-x-2 border-b-2 border-primary bg-primary">
             <div className="flex items-start gap-3 bg-primary px-5 py-5 text-primary-foreground">
               <MapPin aria-hidden="true" className="mt-1 h-4 w-4 shrink-0" />
               <address className="text-sm font-semibold not-italic leading-6">
@@ -108,7 +109,7 @@ export function ContactSection() {
               referrerPolicy="no-referrer-when-downgrade"
                className="block h-72 w-full border-0 md:h-80"
             />
-          </div>
+          </Reveal>
         </div>
       </div>
     </section>
