@@ -81,12 +81,12 @@ function Index() {
         <Reveal>
           <h2 className="mx-auto max-w-6xl text-5xl font-extrabold tracking-tight md:text-7xl">OUR TEAM</h2>
         </Reveal>
-        <div className="mx-auto mt-10 grid max-w-6xl gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mx-auto mt-10 grid max-w-6xl grid-cols-2 gap-3 sm:grid-cols-2 sm:gap-6 lg:grid-cols-3">
           {team.map((m, i) => (
             <Reveal key={m.name} delay={i * 90}>
-              <div className={`${m.tone} flex h-48 flex-col justify-end rounded-3xl p-6 text-primary`}>
-                <div className="text-lg font-bold leading-snug sm:text-xl">{m.name}</div>
-                <div className="text-sm opacity-80">{m.role}</div>
+              <div className={`${m.tone} flex h-40 flex-col justify-end rounded-3xl p-4 text-primary sm:h-48 sm:p-6`}>
+                <div className="text-base font-bold leading-snug sm:text-xl">{m.name}</div>
+                <div className="text-xs opacity-80 sm:text-sm">{m.role}</div>
               </div>
             </Reveal>
           ))}

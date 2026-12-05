@@ -44,11 +44,11 @@ export function PracticeAreas() {
             <Reveal className="pb-6">
               <h3 id="criminal-heading" className="text-2xl font-bold">Criminal matters</h3>
             </Reveal>
-            <dl className="grid gap-6">
+            <dl className="grid grid-cols-2 gap-3 sm:grid-cols-1 sm:gap-6">
               {criminalMatters.map((matter) => (
-                <Reveal key={matter.title} className="rounded-2xl border border-primary-foreground/15 p-6 sm:p-8">
-                  <dt className="text-lg font-bold uppercase leading-7 sm:text-xl">{matter.title}</dt>
-                  <dd className="mt-4 text-base leading-7 text-primary-foreground/65">{matter.detail}</dd>
+                <Reveal key={matter.title} className="rounded-2xl border border-primary-foreground/15 p-3 sm:p-6 md:p-8">
+                  <dt className="text-xs font-bold uppercase leading-5 sm:text-lg sm:leading-7 md:text-xl">{matter.title}</dt>
+                  <dd className="mt-2 text-[11px] leading-5 text-primary-foreground/65 sm:mt-4 sm:text-base sm:leading-7">{matter.detail}</dd>
                 </Reveal>
               ))}
             </dl>
@@ -57,11 +57,11 @@ export function PracticeAreas() {
             <Reveal className="pb-6">
               <h3 id="civil-heading" className="text-2xl font-bold">Civil matters</h3>
             </Reveal>
-            <dl className="grid gap-6">
+            <dl className="grid grid-cols-2 gap-3 sm:grid-cols-1 sm:gap-6">
               {civilMatters.map((matter) => (
-                <Reveal key={matter.title} className="rounded-2xl border border-primary-foreground/15 p-6 sm:p-8">
-                  <dt className="text-lg font-bold uppercase leading-7 sm:text-xl">{matter.title}</dt>
-                  <dd className="mt-4 text-base leading-7 text-primary-foreground/65">{matter.detail}</dd>
+                <Reveal key={matter.title} className="rounded-2xl border border-primary-foreground/15 p-3 sm:p-6 md:p-8">
+                  <dt className="text-xs font-bold uppercase leading-5 sm:text-lg sm:leading-7 md:text-xl">{matter.title}</dt>
+                  <dd className="mt-2 text-[11px] leading-5 text-primary-foreground/65 sm:mt-4 sm:text-base sm:leading-7">{matter.detail}</dd>
                 </Reveal>
               ))}
             </dl>
