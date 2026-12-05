@@ -14,3 +14,4 @@
 - [x] Place the chosen "La." monogram centered at the top of the header and set it as the favicon.
 - [x] Remove the FREE CONSULTATION ON FIRST VISIT top bar.
 - [x] Reduce the header wordmark and add disclaimer-gated reveal animations across every section; verify phone and desktop.
+- [x] Smooth entrance animations and check for page errors on phone and desktop.

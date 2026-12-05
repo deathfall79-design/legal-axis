@@ -28,7 +28,7 @@ function Index() {
     <div className="min-h-screen bg-background font-sans text-foreground">
       <header className="la-anim la-d1 grid grid-cols-3 items-center px-6 py-6 text-xs tracking-wide">
         <nav className="hidden gap-8 md:flex">
-          <a href="#practice">PRACTICE</a><a href="#about">ABOUT</a><a href="#team">TEAM</a>
+          <a href="#practice">PRACTICE</a><a href="#team">TEAM</a>
         </nav>
         <div className="col-span-3 flex flex-col items-center gap-2 md:col-span-1">
           <img

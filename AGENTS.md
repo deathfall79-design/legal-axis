@@ -33,4 +33,5 @@ use the editor.
 - Mount the disclaimer in the shared root as a hydration-safe controlled alert dialog; this covers direct page visits and keeps acknowledgement across in-app navigation without storing visitor data.
 - Share disclaimer acknowledgement through a root context and gate entrance animations and reveal observers on it, so motion starts only after agreement.
 - Use the shared browser-safe Reveal component for scroll entrances across sections; it respects disclaimer acknowledgement and reduced-motion preferences to keep motion consistent.
+- Reveal sections slightly before they enter the viewport and animate only opacity and transforms; this avoids late blank cards and clipped lettering while scrolling.
 - Keep the presentation-only team roster in a browser-safe module so member roles can be tested independently of routing.
