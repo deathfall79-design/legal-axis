@@ -6,6 +6,7 @@ import { PracticeAreas } from "@/components/practice-areas";
 import { SiteFooter } from "@/components/site-footer";
 import { Button } from "@/components/ui/button";
 import { ArrowDown } from "lucide-react";
+import { GavelDrop } from "@/components/gavel-drop";
 import { Reveal } from "@/components/reveal";
 import { team } from "@/lib/team";
 
@@ -76,6 +77,8 @@ function Index() {
       </section>
 
       <PracticeAreas />
+
+      <GavelDrop />
 
       <section id="team" className="bg-primary px-6 py-14 text-primary-foreground">
         <Reveal>
