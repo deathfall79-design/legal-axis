@@ -35,3 +35,5 @@ use the editor.
 - Use the shared browser-safe Reveal component for scroll entrances across sections; it respects disclaimer acknowledgement and reduced-motion preferences to keep motion consistent.
 - Reveal sections slightly before they enter the viewport and animate only opacity and transforms; this avoids late blank cards and clipped lettering while scrolling.
 - Keep the presentation-only team roster in a browser-safe module so member roles can be tested independently of routing.
+- Keep strike audio in a browser-safe utility initialized by the disclaimer agreement gesture; this unlocks playback without SSR side effects or storing visitor settings.
+- Drive the silver gavel's swing from smoothed scroll progress and trigger sound, shockwave and writing on the impact crossing only; this keeps the effects synchronized and avoids repeated sound during small scroll changes.

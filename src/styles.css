@@ -63,6 +63,8 @@
   --color-chart-4: var(--chart-4);
   --color-chart-5: var(--chart-5);
   --font-sans: "Montserrat", ui-sans-serif, system-ui, sans-serif;
+  --font-script: "Great Vibes", cursive;
+  --color-impact: var(--impact);
   --color-tile-1: var(--tile-1);
   --color-tile-2: var(--tile-2);
   --color-tile-3: var(--tile-3);
@@ -82,6 +84,7 @@
 :root {
   --radius: 0.625rem;
   --background: oklch(0.93 0.004 85);
+  --impact: oklch(0.65 0.09 210);
   --tile-1: oklch(0.85 0.15 90);
   --tile-2: oklch(0.78 0.11 30);
   --tile-3: oklch(0.8 0.09 200);
@@ -123,6 +126,7 @@
 
 .dark {
   color-scheme: dark;
+  --impact: oklch(0.8 0.09 210);
   --background: oklch(0.129 0.042 264.695);
   --foreground: oklch(0.984 0.003 247.858);
   --card: oklch(0.208 0.042 265.755);
@@ -321,20 +325,30 @@
   }
 }
 
-@keyframes la-gavel-impact {
-  0% { transform: scale(1, 1); }
-  30% { transform: scale(1.04, 0.86); }
-  60% { transform: scale(0.98, 1.04); }
-  100% { transform: scale(1, 1); }
-}
-.la-gavel-box[data-hit="true"] { animation: la-gavel-impact 0.45s ease-out; }
-.la-gavel-text {
-  opacity: 0;
-  transform: translateY(16px);
-  transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.2s, transform 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.2s;
-}
-.la-gavel-text[data-hit="true"] { opacity: 1; transform: none; }
+.la-justice-stage { position: relative; width: 100%; aspect-ratio: 1.45; }
+.la-silver-plate { position: absolute; width: 51%; left: 15%; top: 69%; }
+.la-gavel-anchor { position: absolute; left: 40%; top: 87%; width: 73%; transform-origin: 0 0; will-change: transform; }
+.la-silver-gavel { width: 100%; transform: translate(-13%, -86%); }
+.la-justice-writing { font-family: var(--font-script); min-height: 1.6em; }
+.la-justice-writing span { display: inline-block; padding: 0.1em 0.18em; clip-path: inset(0 100% 0 0); }
+.la-justice-writing[data-hit="true"] span { animation: la-write 1.65s ease-in-out 0.42s both; }
+@keyframes la-write { to { clip-path: inset(0 -3% 0 0); } }
+.la-shockwaves { position: absolute; left: 40%; top: 78%; width: 58%; height: 15%; transform: translate(-50%, -50%); pointer-events: none; }
+.la-shockwaves i { position: absolute; inset: 0; border: 2px solid var(--impact); border-radius: 50%; opacity: 0; }
+.la-shockwaves[data-hit="true"] i { animation: la-shockwave 0.85s ease-out both; }
+.la-shockwaves[data-hit="true"] i:nth-child(2) { animation-delay: 0.09s; }
+.la-shockwaves[data-hit="true"] i:nth-child(3) { animation-delay: 0.18s; }
+@keyframes la-shockwave { from { opacity: 0.8; transform: scale(0.35); } to { opacity: 0; transform: scale(1.6); } }
+.la-impact-rays { position: absolute; left: 40%; top: 76%; width: 0; height: 0; }
+.la-impact-rays i { position: absolute; bottom: 0; left: 0; width: 2px; height: 40px; transform-origin: center bottom; }
+.la-impact-rays i::after { content: ""; position: absolute; inset: 0; background: var(--impact); opacity: 0; }
+.la-impact-rays[data-hit="true"] i::after { animation: la-impact-ray 0.5s ease-out both; }
+@keyframes la-impact-ray { from { opacity: 0.8; transform: translateY(0) scaleY(0.2); } to { opacity: 0; transform: translateY(-30px) scaleY(0.7); } }
+.la-justice-section[data-hit="true"] .la-silver-plate { animation: la-plate-impact 0.38s ease-out; }
+@keyframes la-plate-impact { 25% { transform: translateY(3px); } 55% { transform: translateY(-2px); } 80% { transform: translateY(1px); } }
 @media (prefers-reduced-motion: reduce) {
-  .la-gavel-box[data-hit="true"] { animation: none; }
-  .la-gavel-text { transition: none; }
+  .la-justice-section[data-hit="true"] .la-silver-plate,
+  .la-shockwaves[data-hit="true"] i,
+  .la-impact-rays[data-hit="true"] i::after { animation: none; }
+  .la-justice-writing[data-hit="true"] span { animation: none; clip-path: none; }
 }

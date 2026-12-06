@@ -14,4 +14,8 @@
 - [x] Place the chosen "La." monogram centered at the top of the header and set it as the favicon.
 - [x] Remove the FREE CONSULTATION ON FIRST VISIT top bar.
 - [x] Reduce the header wordmark and add disclaimer-gated reveal animations across every section; verify phone and desktop.
-- [x] Smooth entrance animations and check for page errors on phone and desktop.- [x] Add scroll-driven gavel-hits-box section with "Justice will prevail" above OUR TEAM.
+- [x] Smooth entrance animations and check for page errors on phone and desktop.
+- [x] Add scroll-driven gavel-hits-box section with "Justice will prevail" above OUR TEAM.
+
+- [x] Replace the black box with a silver plate and reference-style silver hammer swing.
+- [x] Synchronize shockwave, strike sound and writing after impact; verify phone and desktop.
