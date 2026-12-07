@@ -1,0 +1,5 @@
+# Nitro auto-detects Netlify during the build: the SSR function is emitted to
+# .netlify/functions-internal and static client assets are written to dist/.
+[build]
+  command = "bun run build"
+  publish = "dist"
