@@ -4,6 +4,7 @@ import { Button } from "@/components/ui/button";
 import { Volume2, VolumeX } from "lucide-react";
 import gavel from "@/assets/silver-gavel-strike.png.asset.json";
 import plate from "@/assets/silver-sounding-plate.png.asset.json";
+import { AssetImage } from "@/components/asset-image";
 
 export function GavelDrop() {
   const ref = useRef<HTMLElement>(null);
@@ -58,11 +59,11 @@ export function GavelDrop() {
           </Button>
         </div>
         <div className="la-justice-stage" aria-hidden="true">
-          <img className="la-silver-plate" src={plate.url} alt="" width={1000} height={529} />
+          <AssetImage className="la-silver-plate" asset={plate} alt="" width={1000} height={529} />
           <div className="la-shockwaves" data-hit={hit}><i /><i /><i /></div>
           <div className="la-impact-rays" data-hit={hit}>{Array.from({ length: 7 }, (_, i) => <i key={i} style={{ transform: `rotate(${-75 + i * 25}deg)` }} />)}</div>
           <div className="la-gavel-anchor" style={{ transform: `translate(${remaining * 28}%, ${remaining * -190}%) rotate(${remaining * 32}deg)`, opacity: acknowledged ? 1 : 0 }}>
-            <img className="la-silver-gavel" src={gavel.url} alt="" width={1100} height={674} />
+            <AssetImage className="la-silver-gavel" asset={gavel} alt="" width={1100} height={674} />
           </div>
         </div>
         <p data-hit={hit} className="la-justice-writing mt-4 text-center text-4xl font-bold leading-normal sm:text-6xl"><span>Justice will prevail</span></p>

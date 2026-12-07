@@ -6,6 +6,7 @@ import { PracticeAreas } from "@/components/practice-areas";
 import { SiteFooter } from "@/components/site-footer";
 import { Button } from "@/components/ui/button";
 import { ArrowDown } from "lucide-react";
+import { AssetImage } from "@/components/asset-image";
 import { GavelDrop } from "@/components/gavel-drop";
 import { Reveal } from "@/components/reveal";
 import { team } from "@/lib/team";
@@ -32,8 +33,8 @@ function Index() {
           <a href="#practice">PRACTICE</a><a href="#team">TEAM</a>
         </nav>
         <div className="col-span-3 flex flex-col items-center gap-2 md:col-span-1">
-          <img
-            src={monogram.url}
+          <AssetImage
+            asset={monogram}
             alt="Legal Axis monogram"
             width={867}
             height={678}
@@ -51,8 +52,8 @@ function Index() {
         </div>
 
         <div className="relative mx-auto mt-2 flex max-w-6xl justify-center">
-          <img
-            src={portrait.url}
+          <AssetImage
+            asset={portrait}
             alt="AD Mehmood Pracha"
             width={999}
             height={1280}
