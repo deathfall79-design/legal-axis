@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import portrait from "@/assets/ad-mehmood-pracha-cutout-clean.png.asset.json";
+import portrait from "@/assets/mehmood-pracha-portrait.jpg.asset.json";
 import monogram from "@/assets/legal-axis-monogram.png.asset.json";
 import { ContactSection } from "@/components/contact-section";
 import { PracticeAreas } from "@/components/practice-areas";
@@ -54,8 +54,8 @@ function Index() {
           <img
             src={portrait.url}
             alt="AD Mehmood Pracha"
-            width={896}
-            height={1200}
+            width={999}
+            height={1280}
             className="la-photo pointer-events-none h-[38svh] max-h-[820px] w-auto max-w-full [mask-image:linear-gradient(to_bottom,black_66%,transparent_92%)] sm:h-[62vh] md:h-[56vh]"
           />
         </div>

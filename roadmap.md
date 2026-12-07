@@ -19,3 +19,4 @@
 
 - [x] Replace the black box with a silver plate and reference-style silver hammer swing.
 - [x] Synchronize shockwave, strike sound and writing after impact; verify phone and desktop.
+- [x] Remove the women-related and NDPS practice cards, put Sanawar first and Nikhil second, and replace the main portrait; verify phone and desktop.

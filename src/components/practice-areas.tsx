@@ -10,8 +10,6 @@ const criminalMatters = [
   { title: "Offences against persons & property", detail: "Matters involving assault, hurt, homicide, theft, robbery, criminal breach of trust, cheating and forgery." },
   { title: "Economic & financial offences", detail: "Fraud, corruption and money-laundering matters, including proceedings under the Prevention of Corruption Act and PMLA." },
   { title: "Cybercrime & online fraud", detail: "Online financial fraud, identity theft, unlawful access, digital harassment and disputes involving electronic evidence." },
-  { title: "NDPS & special-law cases", detail: "Bail, trial and appeals in narcotics cases and other special criminal statutes, including UAPA, subject to their specific requirements." },
-  { title: "Women, children & juvenile justice", detail: "Domestic violence, dowry-related offences, sexual offences, POCSO proceedings and matters under the Juvenile Justice framework." },
   { title: "Cheque dishonour & criminal writs", detail: "Section 138 cheque-bounce complaints and defence; appropriate writ remedies concerning unlawful detention or criminal process." },
 ];
 
