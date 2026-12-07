@@ -287,10 +287,16 @@
 }
 
 .la-disclaimer {
-  max-height: calc(100svh - 2rem);
+  max-height: calc(100svh - 3rem);
   overflow-y: auto;
   animation-duration: 300ms;
   animation-timing-function: ease-in-out;
+}
+
+@media (min-width: 640px) {
+  .la-disclaimer {
+    max-height: calc(100svh - 2rem);
+  }
 }
 
 .la-disclaimer[data-state="open"] {
