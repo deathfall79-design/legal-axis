@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import portrait from "@/assets/mehmood-pracha-portrait.jpg.asset.json";
+import portrait from "@/assets/mehmood-pracha-transparent.png.asset.json";
 import monogram from "@/assets/legal-axis-monogram.png.asset.json";
 import { ContactSection } from "@/components/contact-section";
 import { PracticeAreas } from "@/components/practice-areas";
