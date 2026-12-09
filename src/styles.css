@@ -332,8 +332,8 @@
 }
 
 .la-justice-stage { position: relative; width: 100%; aspect-ratio: 1.45; }
-.la-silver-plate { position: absolute; width: 51%; left: 15%; top: 69%; }
-.la-gavel-anchor { position: absolute; left: 40%; top: 87%; width: 73%; transform-origin: 0 0; will-change: transform; }
+.la-silver-plate { position: absolute; width: 51%; left: 24.5%; top: 69%; }
+.la-gavel-anchor { position: absolute; left: 50%; top: 89%; width: 73%; transform-origin: 0 0; will-change: transform; }
 .la-silver-gavel { width: 100%; transform: translate(-13%, -86%); }
 .la-justice-writing { font-family: var(--font-script); min-height: 1.6em; }
 .la-justice-writing span { display: inline-block; padding: 0.1em 0.18em; clip-path: inset(0 100% 0 0); }
