@@ -81,7 +81,8 @@ function Index() {
 
       <GavelDrop />
 
-      <section id="team" className="bg-primary px-6 py-14 text-primary-foreground">
+      <section id="team" className="bg-background px-6 py-14 text-primary">
+
         <Reveal>
           <h2 className="mx-auto max-w-6xl text-5xl font-extrabold tracking-tight md:text-7xl">OUR TEAM</h2>
         </Reveal>
